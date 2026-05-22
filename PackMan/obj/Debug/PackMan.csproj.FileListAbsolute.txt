@@ -1,0 +1,8 @@
+E:\CSharp\Console\PackMan\PackMan\bin\Debug\PackMan.exe.config
+E:\CSharp\Console\PackMan\PackMan\bin\Debug\PackMan.exe
+E:\CSharp\Console\PackMan\PackMan\bin\Debug\PackMan.pdb
+E:\CSharp\Console\PackMan\PackMan\obj\Debug\PackMan.csproj.AssemblyReference.cache
+E:\CSharp\Console\PackMan\PackMan\obj\Debug\PackMan.csproj.CoreCompileInputs.cache
+E:\CSharp\Console\PackMan\PackMan\obj\Debug\PackMan.exe
+E:\CSharp\Console\PackMan\PackMan\obj\Debug\PackMan.pdb
+E:\CSharp\Console\PackMan\PackMan\bin\Debug\Maps\map.txt
