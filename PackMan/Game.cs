@@ -25,6 +25,7 @@ namespace PackMan
             _player = new Player(1, 1);
             _bag = new Inventory(_map, 1);
             _enemies = new List<Enemy>();
+            _score = 0;
 
             CreateEnemies();
         }
